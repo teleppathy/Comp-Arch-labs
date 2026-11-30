@@ -1,0 +1,93 @@
+    1  clear
+    2  uname -a 
+    3  sudo apt update && sudo apt upgrade
+    4  cat /etc/apt/sources.list
+    5  sudo apt install vim
+    6  cd~
+    7  cd ~
+    8  cd Downloads
+    9  man ls
+   10  ls -la
+   11  dpkg -i package.deb
+   12  dpkg -i htop_3.0.5-7build2_amd64.deb
+   13  sudo dpkg -i htop_3.0.5-7build2_amd64.deb
+   14  cd /
+   15  sudo su
+   16  echo "hi all"
+   17  echo "$PWD hi all here!"
+   18  cd ~
+   19  touch hi.sh~
+   20  echo $PATH
+   21  vi hi.sh
+   22  ./hi.sh
+   23  chmod +x hi.sh
+   24  chmod 777 hi.sh
+   25  ./hi.sh
+   26  ./hi.sh Ukraine
+   27  cp hi.sh scripts/
+   28  mkdir scripts
+   29  cp hi.sh scripts/
+   30  cp scripts Documents/
+   31  cp -r scripts Documents/
+   32  cd scripts
+   33  mv hi.sh ..
+   34  cd ..
+   35  rm scripts
+   36  rm -r scripts
+   37  cd /bin
+   38  ls -l
+   39  cd ../..
+   40  tar -cvf scripts.tar scripts
+   41  cd ~
+   42  tar -cvf scripts.tar scripts
+   43  tar -cvf scripts.tar Documents/scripts
+   44  cat hi.sh
+   45  cat /var/log/syslog
+   46  tail -n 20 /var/log/syslog
+   47  less /var/log/syslog
+   48  cd /
+   49  find . -name "dhcp"
+   50  find . -name "*dhcp*"
+   51  find . -name "*dhcp*" | grep -i --color=always "dhcp"
+   52  find . -name "*dhcp*" | grep -i --color=always "etc"
+   53  ping google.com
+   54  ping google.com > ping.log &
+   55  date
+   56  sudo ping google.com
+   57  vlc &
+   58  q
+   59  cd ~
+   60  sudo apt update && sudo apt install -y vlc
+   61  vlc &
+   62  q
+   63  ls -l
+   64  cd /bin
+   65  ls
+   66  echo $PATH
+   67  set
+   68  whoami
+   69  cd /etc/
+   70  ls
+   71  cd . .
+   72  cd ..
+   73  cd lib
+   74  ls
+   75  dmesg
+   76  sudo dmesg
+   77  ls /dev
+   78  sudo dmesg -c
+   79  sudo dmesg | tail
+   80  df -h
+   81  cd /home
+   82  ls -l
+   83  lsmod
+   84  cd /proc
+   85  cat cpuinfo
+   86  echo 1 > /proc/sys/net/ipv4/ip_forward
+   87  sudo echo 1 > /proc/sys/net/ipv4/ip_forward
+   88  sudo su
+   89  history
+   90  lspci
+   91  history > history.txt
+   92  cd ~
+   93  history > history.txt
