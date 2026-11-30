@@ -87,15 +87,15 @@
    87  sudo echo 1 > /proc/sys/net/ipv4/ip_forward
    88  sudo su
    89  history
-   90. ifconfig
-   91. ifconfig -a
-   92. cd ~
-   93. echo "vika" > 1.txt
-   94. cat 1.txt
-   95. echo "vasya" > 2.txt
-   96. cat 2.txt
-   97. diff 1.txt 2.txt
-   98. history
-   99. lspci
-   100. history > history.txt
+   90  ifconfig
+   91  ifconfig -a
+   92  cd ~
+   93  echo "vika" > 1.txt
+   94  cat 1.txt
+   95  echo "vasya" > 2.txt
+   96  cat 2.txt
+   97  diff 1.txt 2.txt
+   98  history
+   99  lspci
+   100  history > history.txt
   
